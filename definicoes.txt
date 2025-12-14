@@ -1,0 +1,17 @@
+Entendendo a estrutura e funcionalidade das partes de uma API
+
+Ao exucutar server.js
+
+--> Node lê o arquivo server.js 
+--> Importa app.js
+--> Cria aplicação Express
+--> Executa app.listen()
+--> Abre a porta
+--> Servidor aguarda requisições (Servidor ativo)
+
+Caminhos: 
+
+--> ./app	    arquivo na mesma pasta
+--> ../app	    volta uma pasta
+--> ../../app   volta duas pastas
+--> /app        caminho absoluto (raiz do sistema)
